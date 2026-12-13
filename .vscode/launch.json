@@ -3,10 +3,17 @@
     "configurations": [
         {
             "type": "java",
+            "name": "whiledemo",
+            "request": "launch",
+            "mainClass": "whiledemo",
+            "projectName": "whiledemo_4707faf1"
+        },
+        {
+            "type": "java",
             "name": "main",
             "request": "launch",
             "mainClass": "whiledemo",
             "projectName": "whiledemoProject"
-     }
+        }
     ]
 }
